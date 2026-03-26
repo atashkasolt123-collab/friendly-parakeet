@@ -1,0 +1,14 @@
+TOKEN = "8694583809:AAG3WzJnOvr_5PMuQJ7YA-aXbU_ZKvJqkqQ" # Токен бота
+CHANNEL_ID = -1003345161317 # ID канала со ставками
+ADMINS = [7313407194,8473589780] # ID админов
+BET_URL = "" # Ссылка на счет
+CRYPTOPAY_TOKEN = "552114:AAhzauba3HTDp8sMAmPnhT40MBPe1kFQ14n" # Тут CryptoPay токен
+WIN_IMAGE = "win.jpg" # Название файла с картинкой выигрыша
+LOSE_IMAGE = "lose.jpg" # Название файла с картинкой проигрыша
+LOGS_ID =  # ID канала с оплатами
+RULES_LINK = "https://t.me/WeqLive/2" # Ссылка на канал с правилами
+NEWS_LINK = "https://t.me/WeqLive/2" # Ссылка на новостной канал
+OWNER_LINK = "t.me/qwhatss" # Ссылка на владельца/поддержку
+PEREHOD_LINK = "https://t.me/weqcazino" # Ссылка на переходник
+BETS_LINK = "https://t.me/WeqLive" # Ссылка на канал ставок
+CASINO_NAME = "WeqCas" # Название казино
